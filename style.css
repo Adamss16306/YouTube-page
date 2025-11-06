@@ -1,0 +1,64 @@
+p {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 5px;
+}
+
+body {
+    margin: 0;
+    padding-top: 75px;
+    padding-left: 95px;
+    padding-right: 24px;
+    background-color: rgb(248, 248, 248);
+}
+
+.video-preview {
+    display: inline-block;
+    width: 250px;
+    margin: 2px 2px;
+}
+
+.thumbnail {
+    width: 100%;
+    border-radius: 9px;
+}
+.thumbRow{
+    position: relative;
+    margin-bottom: 8px;
+}
+.time{
+    background-color: rgba(29, 27, 27, 0.637);
+    color:white;
+    position: absolute;
+    bottom:10px;
+    right: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    padding : 4px 4px;
+    border-radius: 2px;
+}
+
+.video-title {
+    width: 200px;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.video-author,
+.video-stats {
+    color: rgb(95, 95, 95);
+    font-size: 10px;
+    margin: 0 0;
+}
+
+.video-info-grid {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    margin-bottom: 10px;
+}
+
+.thumbnail,
+.video-title,
+.profile-picture:hover {
+    cursor: pointer;
+}
